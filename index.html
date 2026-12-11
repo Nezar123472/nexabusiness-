@@ -81,7 +81,12 @@ footer b{color:#f68b1e}
 </style>
 </head>
 <body>
-
+<style>
+@keyframes spinGold{0%{transform:perspective(600px) rotateY(0deg)}100%{transform:perspective(600px) rotateY(360deg)}}
+.nexa-gold{position:fixed;top:10px;right:10px;width:90px;height:90px;border-radius:15px;z-index:9999;box-shadow:0 5px 20px rgba(0,0,0,.3);border:2px solid gold;animation:spinGold 4s infinite linear}
+.nexa-gold:hover{animation-play-state:paused}
+</style>
+<img src="IMG-20261211-WA9206.jpg" alt="NexaBusiness" class="nexa-gold">
 <div class="topbar">🚚 Livraison 24h Maroc | <span>WhatsApp +212659734060</span></div>
 
 <header>
