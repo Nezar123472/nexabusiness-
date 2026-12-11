@@ -7,6 +7,13 @@ Paiement: CIH / CashPlus / Payoneer - WhatsApp +212659734060
 <!DOCTYPE html>
 <html lang="fr">
 <head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NFSVRRLP"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'GTM-NFSVRRLP');
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>NexaBusiness - Ebook 49DH, Site 1990DH, Agent IA 299DH Maroc</title>
@@ -224,6 +231,26 @@ document.addEventListener('keydown',function(e){
 if((e.ctrlKey&&['s','u','c'].includes(e.key.toLowerCase()))||e.key=='F12'){e.preventDefault();alert('© 2026 NexaBusiness - Copyright protege.');}
 });
 </script>
+<!-- Avis visiteurs NexaBusiness -->
+<div style="background:#f0f7ff;padding:20px;margin:20px;border-radius:15px;text-align:center">
+<h3>شنو رأيك فالخدمة ديالنا؟</h3>
+<input id="nom" placeholder="سميتك" style="width:90%;padding:12px;margin:5px;border-radius:10px;border:1px solid #ccc">
+<input id="ville" placeholder="مدينتك - مثال: الدار البيضاء" style="width:90%;padding:12px;margin:5px;border-radius:10px;border:1px solid #ccc">
+<textarea id="avis" placeholder="كتب لينا رأيك هنا..." style="width:90%;padding:12px;margin:5px;border-radius:10px;border:1px solid #ccc"></textarea>
+<button onclick="envoyerAvis()" style="background:#0b5ed7;color:white;padding:12px 25px;border:none;border-radius:10px;font-size:16px">صيفط الرأي ديالك</button>
+<p id="msg"></p>
+</div>
 
+<script>
+function envoyerAvis(){
+  let nom=document.getElementById('nom').value;
+  let ville=document.getElementById('ville').value;
+  let avis=document.getElementById('avis').value;
+  if(!nom||!avis){alert('عمر سميتك والرأي ديالك');return;}
+  let txt=`رأي جديد من السيت:\nالاسم: ${nom}\nالمدينة: ${ville}\nالرأي: ${avis}`;
+  window.open('https://wa.me/212659734060?text='+encodeURIComponent(txt),'_blank');
+  document.getElementById('msg').innerText='شكرا '+nom+'، وصلنا الرأي ديالك ✅';
+}
+</script>
 </body>
 </html>
