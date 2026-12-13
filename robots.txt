@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nezar123472.github.io/nexabusiness-/sitemap.xml
