@@ -21,6 +21,8 @@ https://nexabusiness.github.io/#avis
 <!DOCTYPE html>
 <html lang="fr">
 <head>
+  <meta name="robots" content="index, follow">
+<link rel="canonical" href="https://nezar123472.github.io/">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NexaBusiness Maroc - Nila 99 DH, Recettes 99 DH, Pack Total 999 DH</title>
@@ -166,6 +168,29 @@ document.getElementById('msg').innerText="✅ شكرا "+nom+" من "+ville+"، 
 window.open("https://wa.me/212659734060?text="+encodeURIComponent(texte));
 }
 </script>
-
+<!-- زيادة ديال الفورم - بلا ما نبدل السيت -->
+<div style="background:#fff;margin:18px;padding:22px;border-radius:16px;box-shadow:0 3px 12px #0001" id="avis">
+<h2>⭐ آراء الزبونات</h2>
+<p>خديجة - Casablanca : "Nila 99 DH واعرة، وصلاتني فـ 5 دقايق"</p>
+<p>Salma - Rabat : "Recettes 99 DH ساهلين بزاف"</p>
+<h2>✍️ خلي الرأي ديالك</h2>
+<input id="nom" type="text" placeholder="👤 الاسم ديالك" style="width:92%;padding:15px;margin:8px;border:2px solid #ddd;border-radius:12px;font-size:16px">
+<input id="ville" type="text" placeholder="🏙️ المدينة" style="width:92%;padding:15px;margin:8px;border:2px solid #ddd;border-radius:12px;font-size:16px">
+<input id="email" type="email" placeholder="📧 الإيميل ديالك" style="width:92%;padding:15px;margin:8px;border:2px solid #ddd;border-radius:12px;font-size:16px">
+<textarea id="avisTxt" rows="3" placeholder="💬 الرأي ديالك" style="width:92%;padding:15px;margin:8px;border:2px solid #ddd;border-radius:12px;font-size:16px"></textarea>
+<button onclick="envoyerAvis()" style="display:block;width:92%;background:#25D366;color:#fff;padding:16px;margin:10px auto;border:none;border-radius:12px;font-weight:bold;font-size:18px">📩 صيفط الرأي فـ WhatsApp</button>
+<p id="msg" style="color:#16a34a;font-weight:bold"></p>
+</div>
+<script>
+function envoyerAvis(){
+var nom=document.getElementById('nom').value;
+var ville=document.getElementById('ville').value;
+var email=document.getElementById('email').value;
+var avis=document.getElementById('avisTxt').value;
+if(nom==""||ville==""||email==""||avis==""){alert("عمر الاسم + المدينة + الإيميل + الرأي");return;}
+var texte="Salam NexaBusiness\n👤 الاسم: "+nom+"\n🏙️ المدينة: "+ville+"\n📧 الإيميل: "+email+"\n💬 الرأي: "+avis;
+window.open("https://wa.me/212659734060?text="+encodeURIComponent(texte));
+}
+</script>
 </body>
   </html>
