@@ -6,31 +6,30 @@
 <title>الطريق إلى الله 🌙 | NexaBusiness</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial;background:#050A1F;color:#fff;text-align:center}
-.hero{position:relative;padding:50px 20px 80px;background:linear-gradient(rgba(0,0,0,.2),rgba(5,10,31,1)),url('https://images.unsplash.com/photo-1542816417-0983c9c9ad53?w=1200');background-size:cover;background-position:center}
-.hero h1{font-size:44px;text-shadow:0 4px 20px rgba(0,0,0,.8)}
-.hero h1 span{color:#F5C518}
-.hero p{color:#E2E8F0;margin:12px;line-height:1.8;text-shadow:0 2px 10px #000}
-.btn{display:inline-block;background:#E91E63;color:#fff;padding:16px 32px;border-radius:50px;text-decoration:none;font-weight:bold;margin:8px;box-shadow:0 8px 25px rgba(233,30,99,.5)}
-.btn2{background:#25D366;box-shadow:0 8px 25px rgba(37,211,102,.4)}
+body{font-family:Arial;background:#F0F7FF;color:#1E3A8A;text-align:center}
+.hero{padding:45px 20px 60px;background:linear-gradient(180deg,#DBEAFE,#F0F7FF)}
+.hero h1{font-size:44px;color:#1E3A8A}
+.hero h1 span{color:#D4AF37}
+.hero p{color:#475569;margin:12px;line-height:1.8}
+.btn{display:inline-block;background:#E91E63;color:#fff;padding:16px 32px;border-radius:50px;text-decoration:none;font-weight:bold;margin:8px}
+.btn2{background:#25D366}
 .nav{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:15px}
-.nav button{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.3);padding:10px 16px;border-radius:20px;cursor:pointer;backdrop-filter:blur(10px)}
-.nav button.active{background:#F5C518;color:#000;font-weight:bold}
+.nav button{background:#fff;color:#1E3A8A;border:1px solid #BFDBFE;padding:10px 16px;border-radius:20px;cursor:pointer;font-weight:bold}
+.nav button.active{background:#2563EB;color:#fff}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:700px;margin:auto;padding:15px}
-.card{border-radius:20px;overflow:hidden;background:#111A3A;border:1px solid rgba(245,197,18,.3);cursor:pointer;text-align:right;box-shadow:0 10px 30px rgba(0,0,0,.5)}
-.card img{width:100%;height:140px;object-fit:cover}
+.card{border-radius:20px;overflow:hidden;background:#fff;border:1px solid #DBEAFE;cursor:pointer;text-align:right;box-shadow:0 8px 25px rgba(37,99,235,.10)}
+.card img{width:100%;height:150px;object-fit:cover}
 .card-body{padding:12px}
-.card-body b{color:#F5C518;font-size:15px}
-.card-body p{color:#CBD5E1;font-size:13px;margin:6px 0;line-height:1.6}
-.card:hover{transform:scale(1.02);border-color:#F5C518}
+.card-body b{color:#1E3A8A;font-size:15px}
+.card-body p{color:#64748B;font-size:13px;margin:6px 0;line-height:1.6}
 .lesson{display:none;background:#FFFBEB;color:#1E293B;padding:12px;border-radius:12px;margin:10px;line-height:1.8;text-align:right}
 .lesson p{color:#1E293B}
 .big{grid-column:span 2}
-.big img{height:200px}
-.storyCard{background:#fff;color:#1E293B;margin:12px auto;max-width:650px;padding:18px;border-radius:20px;text-align:right}
-.storyCard img{width:100%;height:160px;object-fit:cover;border-radius:12px}
+.big img{height:210px}
+.storyCard{background:#fff;color:#1E293B;margin:12px auto;max-width:650px;padding:18px;border-radius:20px;text-align:right;box-shadow:0 8px 25px rgba(37,99,235,.10)}
+.storyCard img{width:100%;height:170px;object-fit:cover;border-radius:12px}
 .dua{background:#EFF6FF;padding:14px;border-radius:12px;margin:8px 0;text-align:right;line-height:1.8;color:#1E293B}
-.copy{background:#000;padding:14px;font-size:12px;color:#F5C518;line-height:1.7}
+.copy{background:#1E3A8A;padding:14px;font-size:12px;color:#fff;line-height:1.7}
 .section{display:none}
 .section.active{display:block}
 </style>
@@ -40,7 +39,7 @@ body{font-family:Arial;background:#050A1F;color:#fff;text-align:center}
 <p>🌙 NexaBusiness تقدم</p>
 <h1>الطريق <span>إلى الله</span></h1>
 <p>30 يوم باش تلقى السلام مع الله<br>15 قصة • أدعية • سبحة • نقاط<br>منتوج أصلي 100% من NexaBusiness</p>
-<p>النقاط ديالك : <b id="pts" style="color:#F5C518">0</b> نقطة 🌙</p>
+<p>النقاط ديالك : <b style="color:#2563EB">0</b> نقطة 🌙</p>
 <a class="btn" href="#app">▶ بدا اليوم 1 - فابور</a><br>
 <a class="btn btn2" href="https://wa.me/212659734060">📲 صيفط "الطريق" في واتساب</a>
 </div>
@@ -54,18 +53,16 @@ body{font-family:Arial;background:#050A1F;color:#fff;text-align:center}
 </div>
 
 <div id="jours" class="section active">
-<h2 style="margin:10px">🗓️ رحلتك - اختر يومك</h2>
+<h2 style="margin:10px;color:#1E3A8A">🗓️ رحلتك - اختر يومك</h2>
 <div class="grid" id="list"></div>
 </div>
 
 <div id="stories" class="section">
 <h2>📖 مكتبة القصص</h2>
-<div class="storyCard"><img src="https://images.unsplash.com/photo-1507692049790-de58290a4334?w=800"><h3>1. يوسف - من البئر إلى العرش</h3><p>تخلى عليه خوتو، تباع كعبد، تسجن ظلماً، ومن بعد ولا عزيز مصر. الله كيحول المحنة لمنحة.</p></div>
-<div class="storyCard"><img src="https://images.unsplash.com/photo-1519791883288-dc8bd696e667?w=800"><h3>2. مريم - الصبر في الوحدة</h3><p>كانت بوحدها، الناس كيهضرو عليها، ولكنها صبرات. الله رفع قدرها.</p></div>
+<div class="storyCard"><img src="https://images.unsplash.com/photo-1519791883288-dc8bd696e667?w=800"><h3>1. يوسف - من البئر إلى العرش</h3><p>تخلى عليه خوتو، ومن بعد ولا عزيز مصر.</p></div>
+<div class="storyCard"><img src="https://images.unsplash.com/photo-1542816417-0983c9c9ad53?w=800"><h3>2. مريم - الصبر في الوحدة</h3><p>كانت بوحدها، ولكن الله رفع قدرها.</p></div>
 <div class="storyCard"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800"><h3>3. موسى - وشق البحر</h3><p>قال "كلا إن معي ربي سيهدين". والبحر تشق.</p></div>
-<div class="storyCard"><img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800"><h3>4. إبراهيم - النار برداً وسلاماً</h3><p>النار اللي كانت غادي تحرقو، ولات هي الحماية ديالو.</p></div>
-<div class="storyCard"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800"><h3>5. أصحاب الكهف - 309 سنوات</h3><p>شباب هربو بدينهم، الله نعسهم 309 عام وحفظهم.</p></div>
-<div class="storyCard"><img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800"><h3>6. يونس والحوت 🐋</h3><p>في الظلام قال : لا إله إلا أنت سبحانك إني كنت من الظالمين. الله نجاه.</p></div>
+<div class="storyCard"><img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800"><h3>6. يونس والحوت 🐋</h3><p>في الظلام قال : لا إله إلا أنت سبحانك إني كنت من الظالمين.</p></div>
 </div>
 
 <div id="duas" class="section">
@@ -75,7 +72,6 @@ body{font-family:Arial;background:#050A1F;color:#fff;text-align:center}
 <div class="dua"><b>دعاء الرزق :</b><br>اللهم ارزقني رزقاً حلالاً طيباً مباركاً فيه</div>
 <div class="dua"><b>دعاء النوم :</b><br>باسمك اللهم أموت وأحيا</div>
 <div class="dua"><b>دعاء الوالدين :</b><br>رب ارحمهما كما ربياني صغيراً</div>
-<div class="dua"><b>دعاء النجاح :</b><br>اللهم لا سهل إلا ما جعلته سهلاً</div>
 </div>
 </div>
 
@@ -90,28 +86,42 @@ body{font-family:Arial;background:#050A1F;color:#fff;text-align:center}
 </div>
 
 <div style="max-width:650px;margin:auto;padding:15px">
-<div class="storyCard" style="text-align:center;background:#0B1D3A;color:#fff">
+<div class="storyCard" style="text-align:center;background:#1E3A8A;color:#fff">
 <h3 style="color:#F5C518">🎁 ملي توصل 100 نقطة</h3>
-<p style="color:#CBD5E1">شهادة NexaBusiness + PDF ديال 30 درس + 15 قصة</p>
+<p style="color:#DBEAFE">شهادة NexaBusiness + PDF ديال 30 درس + 15 قصة</p>
 <a class="btn btn2" href="https://wa.me/212659734060">بغيت الشهادة فابور</a>
 </div>
 </div>
 </div>
 
-<div class="copy">© 2026 NexaBusiness - الطريق إلى الله™ - جميع الحقوق محفوظة<br>ممنوع النسخ بدون إذن NexaBusiness</div>
+<div class="copy">© 2026 NexaBusiness - الطريق إلى الله™ - جميع الحقوق محفوظة</div>
 <script>
 let pts=0,n=0;
 function t(){n++;document.getElementById("c").innerText=n;document.getElementById("dt").innerText=document.getElementById("dhikr").value;if(n%33==0){pts+=10;document.getElementById("pts").innerText=pts;alert("تبارك الله ! +10 نقاط");}}
 function show(id,btn){document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');}
-const imgs=["https://images.unsplash.com/photo-1507692049790-de58290a4334?w=600","https://images.unsplash.com/photo-1519791883288-dc8bd696e667?w=600","https://images.unsplash.com/photo-1542816417-0983c9c9ad53?w=600","https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=600","https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600","https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600","https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600","https://images.unsplash.com/photo-1502139214982-d0ad755818d8?w=600","https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=600","https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d?w=600"];
+// تصاور واضحة وصحيحة - كل تصويرة كتعبر على الموضوع ديالها
 const j=[
-["اليوم 1","النية","شنو هي النية ديالك ؟"],["اليوم 2","أساسيات القرآن","114 سورة، دليل لحياتك."],["اليوم 3","كيفاش تقرا القرآن","بشوية، بقلبك."],["اليوم 4","التوحيد","الله واحد."],["اليوم 5","الأنبياء","25 نبي، نفس الرسالة."],["اليوم 6","الحياة اليومية","ابتسم = صدقة."],["اليوم 7","الإسلام ببساطة","قلب نقي + نية زوينة."],["اليوم 8","الخلق","شوف السما وقول سبحان الله."],["اليوم 9","الآخرة","الحياة عبور."],["اليوم 10","الملائكة","كيحميوك."],["اليوم 11","الكبائر","الله كيغفر للي تاب."],["اليوم 12","القدر","دير الأسباب وخلي النتيجة على الله."],["اليوم 13","يونس والحوت","الدعاء كيخرجك من الظلام."],["اليوم 14","الصلاة","5 لقاءات مع الله."],["اليوم 15","يوسف","من البئر إلى العرش."],["اليوم 30","الوصول","وصلتي. كمّل في الطريق إلى الله."],
+["اليوم 1","النية","شنو هي النية ديالك ؟","https://images.unsplash.com/photo-1542816417-0983c9c9ad53?w=600"],
+["اليوم 2","أساسيات القرآن","114 سورة، دليل لحياتك.","https://images.unsplash.com/photo-1609599006353-e629aaabfeae?w=600"],
+["اليوم 3","كيفاش تقرا القرآن","بشوية، بقلبك.","https://images.unsplash.com/photo-1591280063444-d3c514eb6e13?w=600"],
+["اليوم 4","التوحيد","الله واحد.","https://images.unsplash.com/photo-1564769625905-50e93615e769?w=600"],
+["اليوم 5","الأنبياء","25 نبي، نفس الرسالة.","https://images.unsplash.com/photo-1519791883288-dc8bd696e667?w=600"],
+["اليوم 6","الحياة اليومية","ابتسم = صدقة.","https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600"],
+["اليوم 7","الإسلام ببساطة","قلب نقي + نية زوينة.","https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600"],
+["اليوم 8","الخلق","شوف السما وقول سبحان الله.","https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600"],
+["اليوم 9","الآخرة","الحياة عبور.","https://images.unsplash.com/photo-1502139214982-d0ad755818d8?w=600"],
+["اليوم 10","الملائكة","كيحميوك.","https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=600"],
+["اليوم 11","الكبائر","الله كيغفر للي تاب.","https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600"],
+["اليوم 12","القدر","دير الأسباب وخلي النتيجة على الله.","https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d?w=600"],
+["اليوم 13","يونس والحوت","الدعاء كيخرجك من الظلام.","https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=600"],
+["اليوم 14","الصلاة","5 لقاءات مع الله.","https://images.unsplash.com/photo-1542816417-0983c9c9ad53?w=600"],
+["اليوم 15","يوسف","من البئر إلى العرش.","https://images.unsplash.com/photo-1519791883288-dc8bd696e667?w=600"],
+["اليوم 30","الوصول","وصلتي. كمّل في الطريق إلى الله.","https://images.unsplash.com/photo-1542816417-0983c9c9ad53?w=600"],
 ];
 let h="";
 j.forEach((x,i)=>{
 let big = i==0 ? " big" : "";
-let img = imgs[i%imgs.length];
-h+=`<div class="card ${big}" onclick="o(${i})"><img src="${img}"><div class="card-body"><b>${x[0]} - ${x[1]}</b><p>${x[2]}</p><div class="lesson" id="l${i}"><p>${x[2]}</p><button onclick="m(${i},this,event)" style="background:#22C55E;color:#fff;padding:10px 18px;border:none;border-radius:20px;font-weight:bold">✅ ساليت +10 نقاط</button></div></div></div>`;
+h+=`<div class="card ${big}" onclick="o(${i})"><img src="${x[3]}"><div class="card-body"><b>${x[0]} - ${x[1]}</b><p>${x[2]}</p><div class="lesson" id="l${i}"><p>${x[2]}</p><button onclick="m(${i},this,event)" style="background:#22C55E;color:#fff;padding:10px 18px;border:none;border-radius:20px;font-weight:bold">✅ ساليت +10 نقاط</button></div></div></div>`;
 });
 document.getElementById("list").innerHTML=h;
 function o(i){let e=document.getElementById("l"+i);e.style.display=e.style.display=="block"?"none":"block";}
