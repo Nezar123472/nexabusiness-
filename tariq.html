@@ -18,7 +18,19 @@ overflow:hidden;
 padding-bottom:60px;
 }
 /* فراشات وعصافير */
-.fly{position:absolute;font-size:26px;z-index:10;pointer-events:none;animation:fly 8s ease-in-out infinite}
+#sky{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden}
+.fly{position:absolute;pointer-events:none;animation:flyMove 9s ease-in-out infinite, flap 0.6s ease-in-out infinite alternate}
+@keyframes flyMove{
+0%{transform:translate(0,0) rotate(0deg)}
+25%{transform:translate(25px,-45px) rotate(12deg)}
+50%{transform:translate(-20px,-90px) rotate(-12deg)}
+75%{transform:translate(20px,-40px) rotate(8deg)}
+100%{transform:translate(0,0) rotate(0deg)}
+}
+@keyframes flap{
+from{transform:scaleX(1) scaleY(1)}
+to{transform:scaleX(0.55) scaleY(1.15)}
+}
 .f1{top:120px;right:10px;animation-delay:0s}
 .f2{top:300px;left:8px;animation-delay:1s;font-size:30px}
 .f3{top:500px;right:12px;animation-delay:2s}
@@ -66,13 +78,7 @@ padding-bottom:60px;
 </head>
 <body>
 <div class="frame">
-<!-- عصافير وفراشات في الجوانب -->
-<div class="fly f1">🦋</div>
-<div class="fly f2">🐦</div>
-<div class="fly f3">🦋</div>
-<div class="fly f4">🐦</div>
-<div class="fly f5">🦋</div>
-<div class="fly f6">🐦</div>
+<div id="sky"></div>
 
 <div class="hero">
 <p>🌙 NexaBusiness تقدم</p>
@@ -158,6 +164,21 @@ h+=`<div class="card ${big}" onclick="o(${i})"><img src="${x[3]}"><div class="ca
 document.getElementById("list").innerHTML=h;
 function o(i){let e=document.getElementById("l"+i);e.style.display=e.style.display=="block"?"none":"block";}
 function m(i,btn,ev){ev.stopPropagation();pts+=10;document.getElementById("pts").innerText=pts;btn.innerText="✅ ساليت";btn.disabled=true;alert("مبروك ! +10 نقاط 🌙 المجموع : "+pts);}
+  // 25 فراشة وعصفور كيعمرو الإطار
+const sky=document.getElementById("sky");
+const icons=["🦋","🦋","🦋","🦋","🐦","🐦","🦋","🌸","🦋","🐦","🦋","🦋","🐦","🦋","🌺","🦋","🐦","🦋","🦋","🐦","🦋","🦋","🐦","🦋","🦋"];
+icons.forEach((em,i)=>{
+let d=document.createElement("div");
+d.className="fly";
+d.innerText=em;
+d.style.left=(Math.random()*92)+"%";
+d.style.top=(Math.random()*85)+"%";
+d.style.fontSize=(18+Math.random()*18)+"px";
+d.style.animationDuration=(6+Math.random()*6)+"s, "+(0.4+Math.random()*0.4)+"s";
+d.style.animationDelay=(Math.random()*4)+"s, 0s";
+d.style.opacity="0.95";
+sky.appendChild(d);
+});
 </script>
 </body>
 </html>
