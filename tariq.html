@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الطريق إلى الله 🌙 | NexaBusiness</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial;background:#0B1D3A;color:#fff;text-align:center}
+.top{padding:35px 20px}
+.top h1{font-size:42px}
+.top h1 span{color:#F5C518}
+.top p{color:#CBD5E1;margin:12px;line-height:1.8}
+.btn{display:inline-block;background:#E91E63;color:#fff;padding:16px 32px;border-radius:50px;text-decoration:none;font-weight:bold;margin:8px}
+.btn2{background:#25D366}
+.card{background:#fff;color:#1E293B;margin:15px auto;max-width:600px;padding:20px;border-radius:20px;text-align:right}
+.day{background:#F8FAFC;padding:14px;border-radius:12px;margin:8px 0;cursor:pointer;text-align:right}
+.day b{color:#0B1D3A}
+.lesson{display:none;background:#FFFBEB;padding:12px;border-radius:10px;margin-top:10px;line-height:1.8}
+.copy{background:#000;padding:12px;font-size:12px;color:#F5C518;line-height:1.7}
+</style>
+</head>
+<body>
+<div class="top">
+<p>🌙 NexaBusiness تقدم</p>
+<h1>الطريق <span>إلى الله</span></h1>
+<p>30 يوم باش تلقى السلام مع الله<br>قصص إسلامية + أدعية + سبحة<br>منتوج أصلي 100% من NexaBusiness</p>
+<a class="btn" href="#jours">▶ بدا اليوم 1 - فابور</a><br>
+<a class="btn btn2" href="https://wa.me/212659734060">📲 صيفط "الطريق" في واتساب</a>
+</div>
+<div style="max-width:650px;margin:auto;padding:20px" id="jours">
+<h2>🗓️ رحلتك ديال 30 يوم</h2>
+<div id="list"></div>
+<div class="card" style="text-align:center">
+<h3>📖 قصة اليوم : يونس والحوت</h3>
+<p>في الظلام، قال : لا إله إلا أنت سبحانك إني كنت من الظالمين. الله نجاه.</p>
+</div>
+<div class="card" style="text-align:center">
+<h3>📿 السبحة</h3>
+<p>سبحان الله - <span id="c">0</span></p>
+<button onclick="t()" style="background:#22C55E;color:#fff;padding:12px 30px;border:none;border-radius:50px;font-weight:bold">📿 سبّح</button>
+</div>
+<div class="card" style="text-align:center;background:#0B1D3A;color:#fff">
+<h3 style="color:#F5C518">🎁 ملي تسالي 30 يوم</h3>
+<p style="color:#CBD5E1">شهادة NexaBusiness + PDF + مجموعة واتساب</p>
+<a class="btn btn2" href="https://wa.me/212659734060">بغيت الشهادة فابور</a>
+</div>
+</div>
+<div class="copy">© 2026 NexaBusiness - الطريق إلى الله™ - جميع الحقوق محفوظة<br>ممنوع النسخ بدون إذن NexaBusiness</div>
+<script>
+let n=0;function t(){n++;document.getElementById("c").innerText=n;}
+const j=[
+["اليوم 1","النية","شنو هي النية ديالك ؟"],
+["اليوم 2","أساسيات القرآن","114 سورة، دليل لحياتك."],
+["اليوم 3","كيفاش تقرا القرآن","بشوية، بقلبك."],
+["اليوم 4","التوحيد","الله واحد."],
+["اليوم 5","الأنبياء","25 نبي، نفس الرسالة."],
+["اليوم 6","الحياة اليومية","ابتسم = صدقة."],
+["اليوم 7","الإسلام ببساطة","قلب نقي + نية زوينة."],
+["اليوم 8","الخلق","شوف السما وقول سبحان الله."],
+["اليوم 9","الآخرة","الحياة عبور."],
+["اليوم 10","الملائكة","كيحميوك."],
+["اليوم 11","الكبائر","الله كيغفر للي تاب."],
+["اليوم 12","القدر","دير الأسباب وخلي النتيجة على الله."],
+["اليوم 13","يونس والحوت","الدعاء كيخرجك من الظلام."],
+["اليوم 14","الصلاة","5 لقاءات مع الله."],
+["اليوم 15","يوسف","من البئر إلى العرش."],
+["اليوم 30","الوصول","وصلتي. كمّل في الطريق إلى الله."],
+];
+let h="";
+j.forEach((x,i)=>{h+=`<div class="day" onclick="o(${i})"><b>${x[0]} - ${x[1]}</b><div class="lesson" id="l${i}"><p>${x[2]}</p></div></div>`});
+document.getElementById("list").innerHTML=h;
+function o(i){let e=document.getElementById("l"+i);e.style.display=e.style.display=="block"?"none":"block";}
+</script>
+</body>
+</html>
