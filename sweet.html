@@ -5,23 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sweet Smile - حجز موعد</title>
 <style>
-body{font-family:sans-serif;background:#eef6fb;margin:0;padding:20px}
-.card{background:white;padding:30px 20px;border-radius:20px;max-width:500px;margin:30px auto;box-shadow:0 5px 20px rgba(0,0,0,0.1)}
-h2{font-size:32px;text-align:center;color:#0077a3;margin:10px 0}
-p{font-size:20px;text-align:center;color:#555}
-label{font-size:20px;font-weight:bold;display:block;margin-top:20px}
-input,select{width:100%;padding:18px;font-size:20px;margin:10px 0;border:2px solid #ddd;border-radius:12px;box-sizing:border-box}
-button{background:#00a6d6;color:white;border:none;padding:20px;width:100%;border-radius:15px;font-size:22px;font-weight:bold;margin-top:25px}
+body{font-family:sans-serif;background:#eef6fb;margin:0;padding:0}
+.card{background:white;padding:35px 20px;width:100%;box-sizing:border-box;min-height:100vh}
+h2{font-size:38px;text-align:center;color:#0077a3}
+p{font-size:24px;text-align:center;color:#555}
+label{font-size:26px;font-weight:bold;display:block;margin-top:30px}
+input,select{width:100%;padding:22px;font-size:24px;margin:12px 0;border:2px solid #ddd;border-radius:15px;box-sizing:border-box}
+button{background:#00a6d6;color:white;border:none;padding:25px;width:100%;border-radius:15px;font-size:28px;font-weight:bold;margin-top:30px}
 </style>
 </head>
 <body>
 <div class="card">
 <h2>🦷 Sweet Smile Rabat</h2>
 <p>مرحبا بيك، عمر المعلومات وحجز موعدك فـ 30 ثانية</p>
-
 <label>شنو سميتك؟</label>
 <input id="nom" placeholder="كتب سميتك هنا">
-
 <label>شنو بغيتي تدير؟</label>
 <select id="soin">
 <option>تنظيف الأسنان - 500 درهم</option>
@@ -29,22 +27,15 @@ button{background:#00a6d6;color:white;border:none;padding:20px;width:100%;border
 <option>تقويم - استشارة فابور</option>
 <option>تبييض الأسنان - 600 درهم</option>
 </select>
-
 <label>فاش من نهار؟</label>
 <input id="date" type="date">
-
 <label>فاش من ساعة؟</label>
 <select id="heure">
-<option>10:30</option>
-<option>11:00</option>
-<option>15:00</option>
-<option>16:30</option>
+<option>10:30</option><option>11:00</option><option>15:00</option><option>16:30</option>
 </select>
-
 <button onclick="envoyer()">✅ أكد الحجز فـ واتساب</button>
-<p style="font-size:16px">غادي نأكدو ليك فـ واتساب فـ 2 دقايق</p>
+<p style="font-size:20px">غادي نأكدو ليك فـ واتساب فـ 2 دقايق</p>
 </div>
-
 <script>
 function envoyer(){
   let nom=document.getElementById('nom').value;
