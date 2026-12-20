@@ -1,68 +1,146 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="ar" dir="ltr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NizarShop - NexaBusiness</title>
+<title>NizarShop - مساعد السيادة الذكية</title>
 <style>
-body{font-family:Arial,sans-serif;margin:0;background:#f4f6f9;color:#111}
-header{background:#0f172a;color:white;padding:24px 16px;text-align:center}
+*{box-sizing:border-box}
+body{font-family:Arial,sans-serif;margin:0;background:#0f172a;color:#111}
+header{background:#0f172a;color:white;padding:22px 16px;text-align:center}
 header h1{margin:0;font-size:30px}
-header p{margin:8px 0 0;color:#93c5fd}
-main{padding:16px;max-width:900px;margin:auto}
-.card{background:white;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,0.08)}
-.card h2{margin:0 0 8px}
-.prix{color:#16a34a;font-weight:bold;font-size:20px}
-.btn{display:inline-block;background:#16a34a;color:white;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:bold;margin-top:10px}
-.btn2{display:inline-block;background:#0f172a;color:white;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:bold}
-footer{text-align:center;padding:20px;color:#666;font-size:13px}
-a{color:#2563eb}
+header p{color:#93c5fd;margin:6px 0}
+.badge{display:inline-block;background:#16a34a;color:#fff;padding:6px 12px;border-radius:20px;font-size:13px;margin-top:8px}
+main{max-width:920px;margin:auto;padding:14px}
+.card{background:#fff;border-radius:16px;padding:18px;margin:12px 0;box-shadow:0 4px 18px rgba(0,0,0,.2)}
+label{font-weight:bold;font-size:14px}
+select,textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;margin:8px 0 12px;font-size:16px}
+textarea{min-height:90px}
+.btn{width:100%;background:#16a34a;color:#fff;border:0;padding:14px;border-radius:12px;font-size:17px;font-weight:bold;cursor:pointer}
+.btn2{display:inline-block;background:#0f172a;color:#fff;padding:12px 16px;border-radius:10px;text-decoration:none;font-weight:bold;margin-top:10px}
+.btnPDF{display:inline-block;background:#f59e0b;color:#111;padding:13px 16px;border-radius:10px;text-decoration:none;font-weight:bold;margin-top:10px}
+.chip{display:inline-block;background:#eef2ff;padding:7px 10px;border-radius:20px;font-size:13px;margin:3px;cursor:pointer}
+#answer{display:none;white-space:pre-wrap;line-height:1.7}
+.small{font-size:13px;color:#555}
+.price{color:#16a34a;font-weight:bold;font-size:20px}
+footer{color:#cbd5e1;text-align:center;padding:18px;font-size:13px}
 </style>
 </head>
 <body>
 <header>
 <h1>NizarShop</h1>
-<p>By NexaBusiness - Salé / Rabat</p>
-<p>Commande facile sur WhatsApp</p>
+<p>مساعد السيادة الذكية | Assistant Souverain Intelligent</p>
+<p>يجاوب على المشاكل المعقدة - باختصار - بلا نسخ من الكتب</p>
+<span class="badge">قانوني • اقتصادي • تجاري • صحي • ثقافي • فلاحي • تربوي • اجتماعي</span>
 </header>
 <main>
+
 <div class="card">
-<h2>Bienvenue chez NizarShop</h2>
-<p>Ici tu trouves nos produits, nos services et nos offres.</p>
-<p>Tu commandes, on te répond vite sur WhatsApp.</p>
-<a class="btn" href="https://wa.me/212659734060?text=Salam%20NizarShop,%20je%20veux%20commander">Commander sur WhatsApp</a>
+<label>1. شنو هو المجال ديالك ؟ / Domaine ?</label>
+<select id="domain">
+<option value="general">عام / Général</option>
+<option value="legal">قانوني / Juridique</option>
+<option value="eco">اقتصادي / Économique</option>
+<option value="business">تجاري / Commercial</option>
+<option value="health">صحي / Santé - معلومات عامة فقط</option>
+<option value="culture">ثقافي / Culturel</option>
+<option value="agri">فلاحي / Agricole</option>
+<option value="edu">تربوي / Éducation</option>
+<option value="social">اجتماعي / Social</option>
+</select>
+
+<label>2. اللغة / Langue - كيتعرف عليها بوحدو، ولا بدلها هنا</label>
+<select id="lang">
+<option value="auto">تلقائي / Auto - على حساب سؤالك</option>
+<option value="darija">الدارجة</option>
+<option value="ar">العربية الفصحى</option>
+<option value="fr">Français</option>
+<option value="en">English</option>
+</select>
+
+<label>3. كتب سؤالك / Pose ta question</label>
+<textarea id="q" placeholder="مثال: بغيت نفتح محل في سلا، شنو هما الوتائق والخطوات؟ / Exemple: Je veux ouvrir un commerce à Salé, quelles sont les étapes ?"></textarea>
+
+<div>
+<span class="chip" onclick="fillQ('بغيت نفتح محل في سلا، شنو الخطوات؟')">فتح محل</span>
+<span class="chip" onclick="fillQ('عندي كريدي، كيفاش نتفاوض مع البنك؟')">كريدي بنك</span>
+<span class="chip" onclick="fillQ('ولدي ضعيف في الرياضيات، شنو ندير؟')">تربية ولدي</span>
+<span class="chip" onclick="fillQ('عندي أرض فلاحية، شنو نزرع هاد العام؟')">فلاحة</span>
+<span class="chip" onclick="fillQ('Je veux augmenter mes ventes sur WhatsApp, comment faire ?')">Ventes WhatsApp</span>
 </div>
+
+<button class="btn" onclick="ask()">جاوبني باختصار → Répondre</button>
+<p class="small">⚠️ تنبيه : هادا معلومات عامة فقط، ماشي محامي ولا طبيب. إلا كانت حالة خطيرة، سير عند مختص. نحترمو حقوق المؤلف : كانعطيو ملخص من عندنا، ماكننسخوش كتاب ولا مقال.</p>
+</div>
+
+<div class="card" id="answerCard" style="display:none">
+<h2 id="answerTitle">الجواب باختصار</h2>
+<div id="answer"></div>
+<div style="margin-top:14px;background:#fff7ed;border:1px solid #fed7aa;padding:14px;border-radius:12px">
+<b>بغيتي التفاصيل كاملة ؟ / Tu veux le détail complet ?</b><br>
+PDF مفصل + خطة عمل + نموذج + خطوات يوم بيوم<br>
+<span class="price">غير 79 درهم - 79 DH seulement</span><br>
+<a class="btnPDF" id="pdfBtn" target="_blank" href="#">📄 بغيت PDF ب 79 DH - Commander PDF</a>
+<p class="small">غادي نرسلو ليك PDF في واتساب بعد الخلاص.</p>
+</div>
+</div>
+
 <div class="card">
-<h2>Produit 1</h2>
-<p>Site Web Pro pour ton business</p>
-<p class="prix">499 DH</p>
-<p>Design moderne, rapide, avec WhatsApp.</p>
-<a class="btn" href="https://wa.me/212659734060?text=Salam,%20je%20veux%20Produit%201%20-%20499%20DH">Je veux celui-ci</a>
+<h2>كيفاش خدام ؟</h2>
+<p>1. كتكتب سؤالك<br>2. كيجاوبك باختصار : شنو المشكل، شنو الحل، شنو أول خطوة دير اليوم<br>3. إلا بغيتي التفاصيل، كتخلص 79 درهم وكتوصلك PDF كاملة في واتساب</p>
+<a class="btn2" href="https://wa.me/212659734060?text=Salam%20NizarShop,%20bghit%20n3raf%20kifach%20khedam%20l%20mosa3id">سولنا في واتساب - 0659734060</a>
 </div>
+
 <div class="card">
-<h2>Produit 2</h2>
-<p>Agent IA pour ton WhatsApp</p>
-<p class="prix">299 DH</p>
-<p>Il répond à tes clients automatiquement.</p>
-<a class="btn" href="https://wa.me/212659734060?text=Salam,%20je%20veux%20Produit%202%20-%20299%20DH">Je veux celui-ci</a>
+<p><a href="index.html">← Retour NexaBusiness</a> | <a href="nila.html">Nila</a> | <a href="sweet.html">Sweet</a></p>
 </div>
-<div class="card">
-<h2>Produit 3</h2>
-<p>Page NizarShop pour toi</p>
-<p class="prix">199 DH</p>
-<p>Ta propre page comme celle-ci.</p>
-<a class="btn" href="https://wa.me/212659734060?text=Salam,%20je%20veux%20Produit%203%20-%20199%20DH">Je veux celui-ci</a>
-</div>
-<div class="card">
-<h2>Retour au site</h2>
-<p><a href="index.html">Retour à NexaBusiness</a></p>
-<p><a href="nila.html">Voir Nila</a> - <a href="sweet.html">Voir Sweet</a></p>
-<a class="btn2" href="index.html">← Retour accueil</a>
-</div>
+
 </main>
-<footer>
-<p>NizarShop - NexaBusiness - Salé</p>
-<p>nezar123472.github.io/nexabusiness-/nizarshop.html</p>
-</footer>
+<footer>NizarShop - NexaBusiness - Salé | مساعد السيادة الذكية - يحترم حقوق المؤلف</footer>
+
+<script>
+function fillQ(t){document.getElementById('q').value=t;}
+function detectLang(text,sel){
+ if(sel!=='auto') return sel;
+ if(/[\u0600-\u06FF]/.test(text)) return 'darija';
+ if(/\b(the|how|what|my|want|business)\b/i.test(text)) return 'en';
+ if(/\b(je|veux|comment|mon|pour)\b/i.test(text)) return 'fr';
+ return 'darija';
+}
+function ask(){
+ var q=document.getElementById('q').value.trim();
+ var domain=document.getElementById('domain').value;
+ var langSel=document.getElementById('lang').value;
+ if(!q){alert('كتب سؤالك أولا / Écris ta question d’abord');return;}
+ var lang=detectLang(q,langSel);
+ var d={general:'عام',legal:'قانوني',eco:'اقتصادي',business:'تجاري',health:'صحي',culture:'ثقافي',agri:'فلاحي',edu:'تربوي',social:'اجتماعي'}[domain];
+ var out='';
+ if(lang==='darija'){
+  out='واخا، فهمت سؤالك : "'+q+'"\n\n';
+  out+='📌 المجال : '+d+'\n';
+  out+='🎯 المشكل باختصار : هاد المشكل كيتحل على 3 ديال المراحل، ماشي دقة وحدة.\n\n';
+  out+='✅ الحل باختصار :\n1. جمع المعلومات الصحيحة - ماتبداش بلا ورقة وقلم\n2. شوف شنو هو الهدف ديالك الحقيقي - فلوس، وقت، ولا راحة البال\n3. دير أول خطوة صغيرة اليوم، ماشي كلشي دقة وحدة\n\n';
+  if(domain==='legal') out+='⚖️ قانونيا : قلب على النص القانوني الرسمي، سول محامي إلا كان المبلغ كبير، وخلّي كلشي مكتوب وموثق. ماتعتمدش غير على الهضرة.\n\n';
+  if(domain==='eco'||domain==='business') out+='💰 اقتصاديا / تجاريا : حسب التكلفة الحقيقية، شحال غادي تربح، شحال غادي تخسر إلا ما صدقش. بدا صغير، جرب، ومن بعد كبر.\n\n';
+  if(domain==='health') out+='🏥 صحيا : هادي معلومات عامة فقط. إلا كان ألم قوي، سخونية، ولا شك، سير عند طبيب دغيا. ماتاخدش دوا بلا استشارة.\n\n';
+  if(domain==='agri') out+='🌱 فلاحيا : شوف الأرض، الماء، السوق قبل ما تزرع. سول الفلاحين ديال المنطقة و شوف شنو كيتباع مزيان.\n\n';
+  if(domain==='edu') out+='📚 تربويا : 20 دقيقة كل نهار حسن من 3 سوايع مرة في السيمانة. شجع، ماشي غير عاقب.\n\n';
+  if(domain==='social') out+='🤝 اجتماعيا : سمع قبل ما تجاوب. كتب الاتفاق إلا كان فيه فلوس ولا مسؤولية.\n\n';
+  out+='👉 أول خطوة ديرها اليوم : كتب في ورقة : شنو بغيت، شحال عندي، شنو خاصني.\n\n';
+  out+='بغيتي التفاصيل كاملة، خطة عمل، نماذج، وخطوات يوم بيوم ؟ خود PDF ب 79 درهم، غادي نوجدو ليك على حساب حالتك.';
+ } else if(lang==='ar'){
+  out='فهمت سؤالك : "'+q+'"\n\nالمجال : '+d+'\n\nالمشكلة باختصار : كل مشكلة معقدة تنقسم إلى 3 أجزاء : معلومات، هدف، خطوة أولى.\n\nالحل باختصار :\n1. اجمع المعلومات الموثوقة من مصدر رسمي\n2. حدد هدفك بدقة\n3. ابدأ بخطوة صغيرة اليوم\n\nأول خطوة اليوم : اكتب هدفك ومواردك واحتياجاتك في ورقة واحدة.\n\nتريد التفاصيل الكاملة وخطة العمل ؟ اطلب PDF ب 79 درهم، نجهزه لك حسب حالتك.';
+ } else if(lang==='fr'){
+  out='J’ai compris ta question : "'+q+'"\n\nDomaine : '+d+'\n\nLe problème en bref : un problème complexe se découpe en 3 parties : infos, objectif, première étape.\n\nLa solution en bref :\n1. Collecte les infos fiables, source officielle\n2. Clarifie ton vrai objectif\n3. Fais une petite première étape aujourd’hui\n\nPremière étape aujourd’hui : écris ton objectif, tes moyens et ce qu’il te manque.\n\nTu veux le détail complet, plan d’action et modèles ? Commande le PDF à 79 DH, on le prépare pour ton cas.';
+ } else {
+  out='Got your question : "'+q+'"\n\nDomain : '+d+'\n\nProblem in short : every complex problem = 3 parts : info, goal, first step.\n\nSolution in short :\n1. Get reliable info from official source\n2. Clarify your real goal\n3. Do one small first step today\n\nFirst step today : write your goal, your resources and what you miss.\n\nWant full detail + action plan ? Order the PDF for 79 DH, we prepare it for your case.';
+ }
+ document.getElementById('answer').innerText=out;
+ document.getElementById('answerCard').style.display='block';
+ var msg='Salam NizarShop, bghit PDF b 79 DH. Sowali howa: '+q+' - Domaine: '+d+' - Langue: '+lang;
+ document.getElementById('pdfBtn').href='https://wa.me/212659734060?text='+encodeURIComponent(msg);
+ document.getElementById('answerCard').scrollIntoView({behavior:'smooth'});
+}
+</script>
 </body>
 </html>
